@@ -13,7 +13,7 @@ Desarrollo APIs REST con C# y .NET, NestJS y Laravel, y sus interfaces con Angul
 
 ## Proyectos
 
-<a href="https://github.com/Rodribs01/bolsa-trabajo-gador"><img src="assets/bolsa-de-trabajo.png" align="right" width="400" alt="Panel con indicadores, postulaciones por mes y postulantes por profesión"></a>
+<a href="https://github.com/Rodribs01/bolsa-trabajo-gador"><img src="assets/bolsa-de-trabajo.png" align="right" width="320" alt="Panel con indicadores, postulaciones por mes y postulantes por profesión"></a>
 
 ### [Bolsa de Trabajo Departamental](https://github.com/Rodribs01/bolsa-trabajo-gador)
 
@@ -25,7 +25,7 @@ Conecta a postulantes de Oruro con empresas validadas por la Gobernación. Tiene
 
 <br clear="both">
 
-<a href="https://github.com/Rodribs01/microcredit-manager"><img src="assets/microcredit-manager.png" align="right" width="400" alt="Diseño de la pantalla de inicio con los clientes en mora y sus cuotas"></a>
+<a href="https://github.com/Rodribs01/microcredit-manager"><img src="assets/microcredit-manager.png" align="right" width="320" alt="Diseño de la pantalla de inicio con los clientes en mora y sus cuotas"></a>
 
 ### [Microcredit Manager](https://github.com/Rodribs01/microcredit-manager)
 
@@ -37,7 +37,7 @@ Gestiona microcréditos desde la solicitud hasta el último pago: aprobación, p
 
 <br clear="both">
 
-<a href="https://github.com/JorgeMagne/esquora"><img src="assets/esquora.jpg" align="right" width="400" alt="Tres pantallas de ESQUORA: acuerdo, depósito y cobro"></a>
+<a href="https://github.com/JorgeMagne/esquora"><img src="assets/esquora.jpg" align="right" width="320" alt="Tres pantallas de ESQUORA: acuerdo, depósito y cobro"></a>
 
 ### [ESQUORA](https://github.com/JorgeMagne/esquora)
 
